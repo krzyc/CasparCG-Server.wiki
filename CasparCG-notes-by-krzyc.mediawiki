@@ -29,12 +29,12 @@ make -j[number of CPU cores]
 
 After playing HTML template you can get some error messages or even a freeze.
 
-To fix GTK theme error:
+To fix '''GTK theme error''':
 <source>
 sudo apt install gnome-themes-standard
 </source>
 
-To fix Fontconfig error which probably also causes freeze in rendering engine, add below line to script starting CasparCG Server:
+To fix '''Fontconfig error''' which probably also causes freeze in rendering engine, add below line to script starting CasparCG Server:
 <source>
 export FONTCONFIG_PATH=/etc/fonts
 </source>
