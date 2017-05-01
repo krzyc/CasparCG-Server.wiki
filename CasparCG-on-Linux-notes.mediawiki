@@ -25,6 +25,17 @@ make -j[number of CPU cores]
 
 ==Fixing problems on Kubuntu 17.04==
 
+===General===
+
+Error while loading '''libgcrypt.so.11''':<br />
+Extract libgcrypt.so.11 and libgcrypt.so.11.8.2 to CasparCG lib/ directory. You can get it from:<br />
+[https://launchpad.net/ubuntu/+archive/primary/+files/libgcrypt11_1.5.3-2ubuntu4.2_amd64.deb]
+
+Error while loading '''libcgmanager.so.0''':
+<source>
+sudo apt install libcgmanager0
+</source>
+
 ===HTML producer===
 
 After playing HTML template you can get some error messages or even a freeze.
